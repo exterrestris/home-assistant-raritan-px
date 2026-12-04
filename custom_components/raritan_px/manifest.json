@@ -1,10 +1,17 @@
 {
   "domain": "raritan_px",
   "name": "Raritan PX-Series PDU",
+  "categories": [
+    "plugs_switches",
+    "energy.meters_monitoring"
+  ],
   "codeowners": [
     "@exterrestris"
   ],
   "config_flow": true,
+  "connectivity": [
+    "network"
+  ],
   "documentation": "https://github.com/exterrestris/home-assistant-raritan-px",
   "integration_type": "device",
   "iot_class": "local_polling",
